@@ -1,0 +1,159 @@
+{
+  "tracks": [
+    {
+      "id": "track_midnight_drive",
+      "title": "Midnight Drive",
+      "artist": "Neon Vibes",
+      "albumId": "album_neon_city",
+      "duration": 215,
+      "audioUrl": "https://samplelib.com/lib/preview/mp3/sample-15s.mp3",
+      "artworkUrl": "https://images.unsplash.com/photo-1465854224120-69538b96d3b7?auto=format&fit=crop&w=600&q=80",
+      "genres": ["Synthwave", "Electronic"],
+      "isExplicit": false,
+      "playCount": 18324
+    },
+    {
+      "id": "track_ember_skyline",
+      "title": "Ember Skyline",
+      "artist": "Aurora Lane",
+      "albumId": "album_city_lights",
+      "duration": 198,
+      "audioUrl": "https://samplelib.com/lib/preview/mp3/sample-12s.mp3",
+      "artworkUrl": "https://images.unsplash.com/photo-1468174619431-674bfb934852?auto=format&fit=crop&w=600&q=80",
+      "genres": ["Indie", "Pop"],
+      "isExplicit": false,
+      "playCount": 15293
+    },
+    {
+      "id": "track_solar_flare",
+      "title": "Solar Flare",
+      "artist": "Orbit Theory",
+      "albumId": "album_cosmic_echoes",
+      "duration": 242,
+      "audioUrl": "https://samplelib.com/lib/preview/mp3/sample-6s.mp3",
+      "artworkUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80",
+      "genres": ["Electronic", "Dance"],
+      "isExplicit": false,
+      "playCount": 12958
+    },
+    {
+      "id": "track_marble_waves",
+      "title": "Marble Waves",
+      "artist": "Noir Atlas",
+      "albumId": "album_neon_city",
+      "duration": 203,
+      "audioUrl": "https://samplelib.com/lib/preview/mp3/sample-9s.mp3",
+      "artworkUrl": "https://images.unsplash.com/photo-1535743686920-55e4145369b9?auto=format&fit=crop&w=600&q=80",
+      "genres": ["Lo-fi", "Chill"],
+      "isExplicit": false,
+      "playCount": 9823
+    },
+    {
+      "id": "track_crimson_tides",
+      "title": "Crimson Tides",
+      "artist": "Luna Bloom",
+      "albumId": "album_cosmic_echoes",
+      "duration": 256,
+      "audioUrl": "https://samplelib.com/lib/preview/mp3/sample-5s.mp3",
+      "artworkUrl": "https://images.unsplash.com/photo-1521334789630-09cb256ab504?auto=format&fit=crop&w=600&q=80",
+      "genres": ["Ambient", "Electronic"],
+      "isExplicit": false,
+      "playCount": 11304
+    },
+    {
+      "id": "track_golden_hour",
+      "title": "Golden Hour",
+      "artist": "Hazel Harbour",
+      "albumId": "album_city_lights",
+      "duration": 230,
+      "audioUrl": "https://samplelib.com/lib/preview/mp3/sample-3s.mp3",
+      "artworkUrl": "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=600&q=80",
+      "genres": ["Soul", "R&B"],
+      "isExplicit": false,
+      "playCount": 14332
+    }
+  ],
+  "albums": [
+    {
+      "id": "album_neon_city",
+      "title": "Neon City",
+      "artist": "Neon Vibes",
+      "artworkUrl": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=800&q=80",
+      "trackIds": ["track_midnight_drive", "track_marble_waves"],
+      "releaseDate": "2024-07-15",
+      "themeColor": "#1F51FF",
+      "description": "An energetic synthwave ride through neon-lit streets with analog warmth and retro-futuristic sheen."
+    },
+    {
+      "id": "album_city_lights",
+      "title": "City Lights",
+      "artist": "Aurora Lane",
+      "artworkUrl": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80",
+      "trackIds": ["track_ember_skyline", "track_golden_hour"],
+      "releaseDate": "2025-02-01",
+      "themeColor": "#F2994A",
+      "description": "Dreamy indie-pop melodies soaked in amber tones perfect for late-night walks and endless city skylines."
+    },
+    {
+      "id": "album_cosmic_echoes",
+      "title": "Cosmic Echoes",
+      "artist": "Orbit Theory",
+      "artworkUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      "trackIds": ["track_solar_flare", "track_crimson_tides"],
+      "releaseDate": "2023-11-22",
+      "themeColor": "#BB6BD9",
+      "description": "Atmospheric journeys that blend ambient soundscapes with pulsating rhythms inspired by the cosmos."
+    }
+  ],
+  "playlists": [
+    {
+      "id": "playlist_starlit_sessions",
+      "title": "Starlit Sessions",
+      "description": "Warm late-night selections with soft synths and hazy textures for reflection.",
+      "owner": "Aurora Beats Editorial",
+      "artworkUrl": "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=700&q=80",
+      "trackIds": ["track_midnight_drive", "track_crimson_tides", "track_golden_hour"],
+      "tags": ["Chill", "Focus", "Night"],
+      "isPublic": true,
+      "followers": 28534,
+      "isCurated": true
+    },
+    {
+      "id": "playlist_sunrise_run",
+      "title": "Sunrise Run",
+      "description": "Uplifting energy to start your day with movement and momentum.",
+      "owner": "Aurora Beats Editorial",
+      "artworkUrl": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=700&q=80",
+      "trackIds": ["track_ember_skyline", "track_solar_flare", "track_midnight_drive"],
+      "tags": ["Workout", "Pop", "Feel-good"],
+      "isPublic": true,
+      "followers": 43210,
+      "isCurated": true
+    },
+    {
+      "id": "playlist_lofi_focus",
+      "title": "Lo-Fi Focus",
+      "description": "Muted beats and mellow textures for deep concentration.",
+      "owner": "Community • Noir Atlas",
+      "artworkUrl": "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=700&q=80",
+      "trackIds": ["track_marble_waves", "track_crimson_tides", "track_golden_hour"],
+      "tags": ["Study", "Lo-fi"],
+      "isPublic": true,
+      "followers": 9821,
+      "isCurated": false
+    },
+    {
+      "id": "playlist_cosmic_drive",
+      "title": "Cosmic Drive",
+      "description": "Pulsing electronic anthems for nocturnal adventures.",
+      "owner": "Orbit Theory",
+      "artworkUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=80",
+      "trackIds": ["track_solar_flare", "track_midnight_drive", "track_ember_skyline"],
+      "tags": ["Electronic", "Night"],
+      "isPublic": true,
+      "followers": 15342,
+      "isCurated": false
+    }
+  ]
+}
+
